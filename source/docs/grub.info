@@ -1,0 +1,303 @@
+This is grub.info, produced by makeinfo version 7.1.1 from grub.texi.
+
+This manual is for GNU GRUB (version 2.12, 11 December 2026).
+
+   Copyright ©
+1999,2000,2001,2002,2004,2006,2008,2009,2010,2011,2012,2013 Free
+Software Foundation, Inc.
+
+     Permission is granted to copy, distribute and/or modify this
+     document under the terms of the GNU Free Documentation License,
+     Version 1.2 or any later version published by the Free Software
+     Foundation; with no Invariant Sections.
+INFO-DIR-SECTION Kernel
+START-INFO-DIR-ENTRY
+* GRUB: (grub).                 The GRand Unified Bootloader
+* grub-install: (grub)Invoking grub-install.    Install GRUB on your drive
+* grub-mkconfig: (grub)Invoking grub-mkconfig.  Generate GRUB configuration
+* grub-mkpasswd-pbkdf2: (grub)Invoking grub-mkpasswd-pbkdf2.
+* grub-mkrelpath: (grub)Invoking grub-mkrelpath.
+* grub-mkrescue: (grub)Invoking grub-mkrescue.  Make a GRUB rescue image
+* grub-mount: (grub)Invoking grub-mount.        Mount a file system using GRUB
+* grub-probe: (grub)Invoking grub-probe.        Probe device information
+* grub-script-check: (grub)Invoking grub-script-check.
+END-INFO-DIR-ENTRY
+
+
+Indirect:
+grub.info-1: 1158
+grub.info-2: 302022
+
+Tag Table:
+(Indirect)
+Node: Top1158
+Node: Introduction3731
+Node: Overview4175
+Node: Overview-Footnotes6173
+Ref: Overview-Footnote-16234
+Node: History6400
+Node: Changes from GRUB Legacy8490
+Node: Features11024
+Node: Features-Footnotes17593
+Ref: Features-Footnote-117654
+Ref: Features-Footnote-217750
+Ref: Features-Footnote-317897
+Node: Role of a boot loader18042
+Node: Role of a boot loader-Footnotes19381
+Ref: Role of a boot loader-Footnote-119468
+Node: Naming convention19547
+Node: OS-specific notes about grub tools22514
+Node: Installation23550
+Node: Installing GRUB using grub-install24700
+Node: Making a GRUB bootable CD-ROM27055
+Node: Making a GRUB bootable CD-ROM-Footnotes28970
+Ref: Making a GRUB bootable CD-ROM-Footnote-129073
+Node: Device map29148
+Node: BIOS installation31135
+Node: Booting35639
+Node: General boot methods36174
+Node: Loading an operating system directly36871
+Node: Kexec37598
+Node: Chain-loading38361
+Node: Loopback booting39325
+Node: LVM cache booting41083
+Node: OS-specific notes42349
+Node: GNU/Hurd42639
+Node: GNU/Linux43770
+Node: NetBSD45132
+Node: DOS/Windows46626
+Node: Configuration48420
+Node: Simple configuration49140
+Node: Root Identifcation Heuristics68136
+Node: Shell-like scripting71288
+Node: Shell-like scripting-Footnotes79864
+Ref: Shell-like scripting-Footnote-179949
+Node: Multi-boot manual config80076
+Node: Embedded configuration83699
+Node: Theme file format86635
+Ref: Pixmap-styled progress bar88100
+Ref: Plain progress bar, drawn with solid color.88111
+Ref: An example of the slices (in red) used for a terminal window. This drawing was created and sliced in Inkscape_, as the next section explains.91602
+Node: Network112065
+Node: Serial terminal116703
+Node: Vendor power-on keys119107
+Node: Images121086
+Node: Core image size limitation126213
+Node: Filesystem128799
+Node: Device syntax129512
+Node: File name syntax132649
+Node: Block list syntax133763
+Node: Interface134663
+Node: Command-line interface135491
+Node: Command-line interface-Footnotes137415
+Ref: Command-line interface-Footnote-1137504
+Node: Menu interface137599
+Node: Menu entry editor138742
+Node: Environment139484
+Node: Special environment variables140186
+Node: biosnum141346
+Node: check_signatures141870
+Node: chosen142157
+Node: cmdpath142604
+Node: color_highlight143035
+Node: color_normal143455
+Node: config_directory145210
+Node: config_file145504
+Node: debug145905
+Node: default146878
+Node: fallback148334
+Node: gfxmode148671
+Node: gfxpayload149501
+Node: gfxterm_font150691
+Node: grub_cpu150999
+Node: grub_platform151299
+Node: icondir151603
+Node: lang151924
+Node: locale_dir152409
+Node: lockdown152914
+Node: menu_color_highlight153160
+Node: menu_color_normal153662
+Node: net_<INTERFACE>_boot_file154171
+Node: net_<INTERFACE>_clientid154406
+Node: net_<INTERFACE>_clientuuid154648
+Node: net_<INTERFACE>_dhcp_server_name154901
+Node: net_<INTERFACE>_domain155164
+Node: net_<INTERFACE>_extensionspath155411
+Node: net_<INTERFACE>_hostname155666
+Node: net_<INTERFACE>_ip155905
+Node: net_<INTERFACE>_mac156121
+Node: net_<INTERFACE>_next_server156342
+Node: net_<INTERFACE>_rootpath156585
+Node: net_default_interface156824
+Node: net_default_ip157044
+Node: net_default_mac157241
+Node: net_default_server157437
+Node: pager157630
+Node: prefix157890
+Node: pxe_blksize158347
+Node: pxe_default_gateway158524
+Node: pxe_default_server158729
+Node: root158925
+Node: shim_lock159485
+Node: superusers159756
+Node: theme160009
+Node: timeout160334
+Node: timeout_style160995
+Node: tpm_fail_fatal161419
+Node: Environment block162104
+Node: Modules163560
+Node: bli163845
+Node: Commands164824
+Node: Menu-specific commands165713
+Node: menuentry166432
+Node: submenu168021
+Node: Loader commands168554
+Node: chainloader171050
+Node: initrd171743
+Node: initrd16173939
+Node: linux174545
+Node: linux16175452
+Node: xen_hypervisor176157
+Node: xen_module176601
+Node: General commands177102
+Node: serial177552
+Node: terminal_input181249
+Node: terminal_output181919
+Node: terminfo182590
+Node: Command-line commands183877
+Node: [189014
+Node: acpi189185
+Node: authenticate190457
+Node: background_color190877
+Node: background_image191539
+Node: badram192080
+Node: blocklist193455
+Node: boot193674
+Node: cat193981
+Node: clear194958
+Node: cmosclean195121
+Node: cmosdump195410
+Node: cmostest195690
+Node: cmp196033
+Node: configfile196788
+Node: cpuid197202
+Node: crc197770
+Node: cryptomount198037
+Node: cutmem200307
+Node: date201175
+Node: devicetree201704
+Node: distrust202231
+Node: drivemap203017
+Node: echo203854
+Node: efitextmode204829
+Node: eval207063
+Node: export207338
+Node: false207638
+Node: fwsetup207927
+Node: gdbinfo208276
+Node: gettext208815
+Node: gptsync209261
+Node: halt210203
+Node: hashsum210583
+Node: help211884
+Node: hexdump212337
+Node: insmod212954
+Node: keystatus213160
+Node: list_env213785
+Node: list_trusted214140
+Node: load_env214716
+Node: loadfont216402
+Node: loopback216766
+Node: ls217358
+Node: lsfonts217885
+Node: lsmod218052
+Node: md5sum218227
+Node: module218499
+Node: multiboot218796
+Node: nativedisk219894
+Node: normal220278
+Node: normal_exit221046
+Node: parttool221353
+Node: password222880
+Node: password_pbkdf2223147
+Node: plainmount223550
+Node: plainmount-Footnotes227312
+Ref: plainmount-Footnote-1227377
+Node: play227468
+Node: probe228196
+Node: rdmsr228667
+Node: read229439
+Node: reboot229882
+Node: regexp230050
+Node: rmmod230582
+Node: save_env230760
+Node: search231777
+Node: sendkey233391
+Node: set239905
+Node: sha1sum240317
+Node: sha256sum240595
+Node: sha512sum240887
+Node: sleep241177
+Node: smbios241690
+Node: source244754
+Node: test245300
+Node: true248174
+Node: trust248453
+Node: unset249256
+Node: verify_detached249455
+Node: videoinfo250499
+Node: wrmsr250762
+Node: Networking commands251538
+Node: net_add_addr252611
+Node: net_add_dns253135
+Node: net_add_route253411
+Node: net_bootp253939
+Node: net_del_addr254304
+Node: net_del_dns254544
+Node: net_del_route254791
+Node: net_dhcp255025
+Node: net_get_dhcp_option257100
+Node: net_ipv6_autoconf257601
+Node: net_ls_addr258026
+Node: net_ls_cards258274
+Node: net_ls_dns258510
+Node: net_ls_routes258741
+Node: net_nslookup258948
+Node: net_set_vlan259253
+Node: Undocumented commands259716
+Node: Internationalisation265428
+Node: Security272268
+Node: Authentication and authorisation272844
+Node: Using digital signatures276040
+Node: UEFI secure boot and shim279406
+Node: Secure Boot Advanced Targeting280585
+Node: Measured Boot281624
+Node: Lockdown283626
+Node: Platform limitations284127
+Node: Platform-specific operations292136
+Node: Supported kernels293227
+Node: Troubleshooting302022
+Node: GRUB only offers a rescue shell302291
+Node: Firmware stalls instead of booting GRUB305364
+Node: User-space utilities305995
+Node: Invoking grub-install306726
+Node: Invoking grub-mkconfig308949
+Node: Invoking grub-mkpasswd-pbkdf2309631
+Node: Invoking grub-mkrelpath310343
+Node: Invoking grub-mkrescue311165
+Node: Invoking grub-mount313023
+Node: Invoking grub-probe316177
+Node: Invoking grub-script-check318940
+Node: Obtaining and Building GRUB319697
+Node: Reporting bugs320942
+Node: Future323766
+Node: Copying This Manual324166
+Node: GNU Free Documentation License324394
+Node: Index346786
+
+End Tag Table
+
+
+Local Variables:
+coding: utf-8
+End:

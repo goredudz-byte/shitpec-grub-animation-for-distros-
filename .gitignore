@@ -1,0 +1,8 @@
+*.o
+*.log
+*.tmp
+*.bak
+*.pre-*
+build/
+build-animated/
+autom4te.cache/
