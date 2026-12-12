@@ -1,0 +1,9 @@
+Credits
+
+SHITPSEC is partially based on the Tela GRUB theme and built upon GNU GRUB.
+
+- **GNU GRUB:** Original bootloader and graphical menu engine.
+- **Tela GRUB:** Original theme and visual design foundation.
+- **SHITPSEC:** Native GIF playback, programmable animations, distro-specific movements, REPY configuration validation and SafeBoot integration.
+
+SHITPSEC extends these existing projects rather than claiming their original work as its own.
